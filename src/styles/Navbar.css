@@ -1,0 +1,58 @@
+.navbar {
+  background: #14532d;
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.navbar__container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  height: 60px;
+  gap: 16px;
+}
+.navbar__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.navbar__brand-logo {
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+.navbar__brand-text span {
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  display: block;
+}
+.navbar__brand-text small { display: none; }
+.navbar__links {
+  display: flex;
+  list-style: none;
+  gap: 4px;
+  margin-left: auto;
+  align-items: center;
+}
+.navbar__link {
+  color: rgba(255, 255, 255, 0.85);
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  border-radius: 4px;
+  transition: color 0.2s;
+}
+.navbar__link:hover { color: white; }
+.navbar__apply-btn {
+  background: #f59e0b;
+  color: white;
+  padding: 7px 16px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-left: 8px;
+  transition: background 0.2s;
+}
+.navbar__apply-btn:hover { background: #d97706; }

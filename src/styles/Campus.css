@@ -1,0 +1,28 @@
+.campus-page { background: #f7f6f2; }
+
+/* Fests */
+.fests-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
+.fest-card { overflow: hidden; }
+.fest-card__body { padding: 20px 22px; }
+.fest-card__type { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: #f59e0b; font-weight: 700; display: block; margin-bottom: 8px; }
+.fest-card__body h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 8px; color: #222; }
+.fest-card__body p { font-size: 0.88rem; color: #666; line-height: 1.7; }
+
+/* Hostel */
+.hostel-section { background: white; border-top: 1px solid #e5e2d9; }
+.hostel-section__inner { max-width: 1100px; margin: 0 auto; padding: 60px 24px; }
+.hostel-text h2 { font-size: 1.8rem; font-weight: 700; margin-bottom: 14px; color: #222; }
+.hostel-text p { color: #666; line-height: 1.8; margin-bottom: 24px; }
+.hostel-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.hostel-stat {
+  background: #f7f6f2;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+}
+.hostel-stat span { display: block; font-size: 1.4rem; font-weight: 800; color: #14532d; }
+.hostel-stat small { font-size: 0.8rem; color: #666; }
+
+@media (max-width: 600px) {
+  .hostel-stats { grid-template-columns: repeat(2, 1fr); }
+}

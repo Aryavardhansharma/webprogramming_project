@@ -1,0 +1,115 @@
+.about-page { background: #f7f6f2; }
+
+/* Overview */
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 14px;
+  margin-bottom: 40px;
+}
+.overview-item {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.overview-item__label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: #f59e0b; font-weight: 700; }
+.overview-item__val { font-size: 1rem; font-weight: 600; color: #222; }
+
+/* Tabs */
+.about-tabs-section { padding-top: 0; }
+.about-tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 2px solid #e5e2d9;
+  margin-bottom: 36px;
+}
+.about-tab {
+  padding: 12px 28px;
+  background: none;
+  border: none;
+  color: #666;
+  font-size: 1rem;
+  font-weight: 600;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  transition: all 0.2s;
+}
+.about-tab:hover { color: #333; }
+.about-tab--active { color: #14532d; border-bottom-color: #14532d; }
+
+/* Timeline */
+.timeline { position: relative; padding: 20px 0; }
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0; bottom: 0;
+  width: 2px;
+  background: #e5e2d9;
+  transform: translateX(-50%);
+}
+.timeline-item {
+  display: flex;
+  width: 50%;
+  padding: 0 40px 28px 0;
+  justify-content: flex-end;
+}
+.timeline-item.right {
+  margin-left: 50%;
+  padding: 0 0 28px 40px;
+  justify-content: flex-start;
+}
+.timeline-content {
+  max-width: 320px;
+  padding: 16px 20px;
+}
+.timeline-year { display: block; color: #14532d; font-size: 1rem; font-weight: 800; margin-bottom: 6px; }
+.timeline-content p { color: #555; font-size: 0.9rem; line-height: 1.7; }
+
+/* Rankings table */
+.rankings-table { overflow-x: auto; }
+.rankings-table table { width: 100%; border-collapse: collapse; }
+.rankings-table th {
+  text-align: left;
+  padding: 12px 16px;
+  background: #f7f6f2;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #14532d;
+  border-bottom: 1px solid #e5e2d9;
+}
+.rankings-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e2d9;
+  font-size: 0.93rem;
+  color: #555;
+}
+.rankings-table tr:hover td { background: #fafaf8; }
+.rank-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  background: #fef9c3;
+  color: #92400e;
+}
+
+/* Alumni */
+.alumni-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.alumni-card { padding: 20px; }
+.alumni-card__body { display: flex; flex-direction: column; gap: 4px; }
+.alumni-card__body h4 { font-size: 1rem; font-weight: 700; color: #222; }
+.alumni-card__role { font-size: 0.82rem; color: #f59e0b; }
+.alumni-card__degree { font-size: 0.8rem; color: #666; }
+
+/* CTA */
+.about-cta { text-align: center; padding: 60px 24px; background: white; border-top: 1px solid #e5e2d9; }
+.about-cta h2 { font-size: 1.8rem; font-weight: 700; color: #222; }
+
+@media (max-width: 768px) {
+  .timeline::before { left: 16px; }
+  .timeline-item, .timeline-item.right { width: 100%; margin-left: 0; padding: 0 0 24px 44px; justify-content: flex-start; }
+  .timeline-content { max-width: 100%; }
+}

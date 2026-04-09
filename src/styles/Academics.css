@@ -1,0 +1,72 @@
+.academics-page { background: #f7f6f2; }
+
+/* Program counts */
+.prog-count-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 14px;
+}
+.prog-count {
+  padding: 22px 18px;
+  text-align: center;
+}
+.prog-count__n { display: block; font-size: 2.2rem; font-weight: 900; color: #14532d; }
+.prog-count__l { font-size: 0.82rem; color: #666; }
+
+/* B.Tech grid */
+.btech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 10px;
+}
+.btech-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px 16px;
+}
+.btech-card span { font-size: 1.1rem; flex-shrink: 0; margin-top: 2px; }
+.btech-card p { font-size: 0.88rem; font-weight: 500; line-height: 1.4; color: #333; }
+
+/* FFCS */
+.ffcs-section { background: white; border-top: 1px solid #e5e2d9; border-bottom: 1px solid #e5e2d9; padding: 60px 24px; }
+.ffcs-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.ffcs-text h2 { font-size: 1.8rem; font-weight: 700; margin-bottom: 14px; color: #222; }
+.ffcs-text p { color: #666; line-height: 1.8; margin-bottom: 20px; }
+.ffcs-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.ffcs-list li { font-size: 0.93rem; color: #555; display: flex; gap: 8px; align-items: flex-start; }
+.ffcs-visual { display: flex; align-items: center; justify-content: center; }
+.ffcs-badge {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: #14532d;
+  border: 4px solid #f59e0b;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.ffcs-badge span { font-size: 2.2rem; font-weight: 900; color: white; }
+.ffcs-badge small { font-size: 0.75rem; color: rgba(255, 255, 255, 0.8); margin-top: 6px; padding: 0 16px; text-align: center; }
+
+/* Research note */
+.research-note__inner {
+  padding: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+.research-note__inner h3 { font-size: 1.3rem; font-weight: 700; margin-bottom: 10px; color: #222; }
+.research-note__inner p { color: #666; line-height: 1.8; margin-bottom: 14px; }
+.research-note__inner ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.research-note__inner li { font-size: 0.88rem; color: #555; }
+.research-note__inner li::before { content: "→ "; color: #f59e0b; }
+.research-note__inner .btn { flex-shrink: 0; }
+
+@media (max-width: 900px) {
+  .ffcs-inner { grid-template-columns: 1fr; }
+  .research-note__inner { flex-direction: column; text-align: center; }
+}

@@ -1,0 +1,78 @@
+.products-page { padding-top: 80px; }
+.products-page__hero {
+  background: linear-gradient(180deg, rgba(108,99,255,0.1) 0%, transparent 100%);
+  padding: 60px 24px 40px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+.products-page__hero h1 { font-size: 2.8rem; font-weight: 900; margin-bottom: 10px; }
+.products-page__hero p { color: var(--text-muted); font-size: 1.05rem; }
+.products-page__toolbar {
+  max-width: 1200px;
+  margin: 32px auto 0;
+  padding: 0 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+}
+.products-page__categories { display: flex; flex-wrap: wrap; gap: 8px; }
+.cat-pill {
+  padding: 7px 18px;
+  border-radius: 50px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all var(--transition);
+}
+.cat-pill:hover { border-color: var(--primary); color: var(--primary); }
+.cat-pill--active { background: var(--primary); border-color: var(--primary); color: #fff; }
+.products-page__controls { display: flex; gap: 10px; align-items: center; }
+.products-page__search {
+  padding: 9px 16px;
+  border-radius: 50px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.05);
+  color: var(--text);
+  font-size: 0.9rem;
+  outline: none;
+  width: 200px;
+  transition: border-color var(--transition);
+}
+.products-page__search:focus { border-color: var(--primary); }
+.products-page__sort {
+  padding: 9px 16px;
+  border-radius: 50px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.05);
+  color: var(--text);
+  font-size: 0.9rem;
+  outline: none;
+  cursor: pointer;
+}
+.products-page__count {
+  max-width: 1200px;
+  margin: 20px auto 0;
+  padding: 0 24px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+.products-page__grid {
+  max-width: 1200px;
+  margin: 24px auto 80px;
+  padding: 0 24px;
+}
+.products-page__empty {
+  text-align: center;
+  padding: 100px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.products-page__empty span { font-size: 4rem; }
+.products-page__empty h3 { font-size: 1.5rem; }
+.products-page__empty p { color: var(--text-muted); }

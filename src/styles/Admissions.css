@@ -1,0 +1,50 @@
+.admissions-page { background: #f7f6f2; }
+
+/* Dates banner */
+.dates-banner {
+  background: #14532d;
+  color: white;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.date-banner-item {
+  text-align: center;
+  padding: 10px 16px;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.date-banner-item:last-child { border-right: none; }
+.date-banner-item span { font-size: 0.8rem; color: rgba(255, 255, 255, 0.75); }
+.date-banner-item strong { font-size: 1rem; font-weight: 800; }
+.date-banner-item strong.gold { color: #f59e0b; }
+
+/* Eligibility */
+.eligibility-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.eligibility-item { padding: 22px; display: flex; gap: 14px; align-items: flex-start; }
+.eligibility-num { font-size: 1.8rem; font-weight: 900; color: #d5c9b0; line-height: 1; flex-shrink: 0; }
+.eligibility-item p { color: #555; line-height: 1.7; font-size: 0.93rem; }
+
+/* Steps */
+.steps-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+.step-card { padding: 24px; }
+.step-num { display: block; font-size: 2rem; font-weight: 900; color: #d5c9b0; margin-bottom: 10px; line-height: 1; }
+.step-card h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 6px; color: #14532d; }
+.step-card p { color: #666; font-size: 0.87rem; line-height: 1.7; }
+
+/* FAQ */
+.faq-list { display: flex; flex-direction: column; gap: 10px; max-width: 780px; margin: 0 auto; }
+.faq-item { padding: 18px 22px; cursor: pointer; user-select: none; transition: background 0.2s; }
+.faq-item--open { background: #fefce8; }
+.faq-q { display: flex; justify-content: space-between; align-items: center; gap: 16px; font-weight: 600; font-size: 0.93rem; color: #222; }
+.faq-arrow { color: #f59e0b; flex-shrink: 0; }
+.faq-a { margin-top: 12px; color: #666; font-size: 0.9rem; line-height: 1.8; border-top: 1px solid #e5e2d9; padding-top: 12px; }
+
+@media (max-width: 768px) {
+  .dates-banner { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .dates-banner { grid-template-columns: 1fr; }
+}
